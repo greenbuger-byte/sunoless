@@ -1,0 +1,46 @@
+{
+  "" : {
+    "const-values" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-primary.swiftconstvalues",
+    "dependencies" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-primary.d",
+    "diagnostics" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-primary.dia",
+    "emit-module-dependencies" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-primary-emit-module.dia",
+    "pch" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-primary.swiftdeps"
+  },
+  "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/sunoless.build/Release/sunoless.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  },
+  "/Users/greenbug/workspace/my-apps/sunoless/sunoless/Model/AudioFile.swift" : {
+    "index-unit-output-path" : "/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioFile.o",
+    "llvm-bc" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioFile.bc",
+    "object" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioFile.o"
+  },
+  "/Users/greenbug/workspace/my-apps/sunoless/sunoless/Service/AudioPlayer.swift" : {
+    "index-unit-output-path" : "/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioPlayer.o",
+    "llvm-bc" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioPlayer.bc",
+    "object" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioPlayer.o"
+  },
+  "/Users/greenbug/workspace/my-apps/sunoless/sunoless/Service/AudioProcessor.swift" : {
+    "index-unit-output-path" : "/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioProcessor.o",
+    "llvm-bc" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioProcessor.bc",
+    "object" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioProcessor.o"
+  },
+  "/Users/greenbug/workspace/my-apps/sunoless/sunoless/View/ContentView.swift" : {
+    "index-unit-output-path" : "/sunoless.build/Release/sunoless.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/greenbug/workspace/my-apps/sunoless/sunoless/ViewModel/AudioViewModel.swift" : {
+    "index-unit-output-path" : "/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioViewModel.o",
+    "llvm-bc" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioViewModel.bc",
+    "object" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/AudioViewModel.o"
+  },
+  "/Users/greenbug/workspace/my-apps/sunoless/sunoless/sunolessApp.swift" : {
+    "index-unit-output-path" : "/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunolessApp.o",
+    "llvm-bc" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunolessApp.bc",
+    "object" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunolessApp.o"
+  }
+}

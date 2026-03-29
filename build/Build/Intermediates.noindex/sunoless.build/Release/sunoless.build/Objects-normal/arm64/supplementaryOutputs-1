@@ -1,0 +1,12 @@
+{
+  "/Users/greenbug/workspace/my-apps/sunoless/sunoless/Model/AudioFile.swift" : {
+    "abi-baseline-json" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless.abi.json",
+    "const-values" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-primary.swiftconstvalues",
+    "dependencies" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-primary.d",
+    "diagnostics" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-primary.dia",
+    "objc-header" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless-Swift.h",
+    "swiftdoc" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless.swiftdoc",
+    "swiftmodule" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless.swiftmodule",
+    "swiftsourceinfo" : "/Users/greenbug/workspace/my-apps/sunoless/build/Build/Intermediates.noindex/sunoless.build/Release/sunoless.build/Objects-normal/arm64/sunoless.swiftsourceinfo"
+  }
+}

@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D17BFE382F790CB500244D3E /* build_dmg.sh in Resources */ = {isa = PBXBuildFile; fileRef = D17BFE372F790CB200244D3E /* build_dmg.sh */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		D17BFE0D2F79017800244D3E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +31,7 @@
 		D17BFDFF2F79017700244D3E /* sunoless.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = sunoless.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D17BFE0C2F79017800244D3E /* sunolessTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = sunolessTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		D17BFE162F79017800244D3E /* sunolessUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = sunolessUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D17BFE372F790CB200244D3E /* build_dmg.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = build_dmg.sh; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +84,7 @@
 				D17BFE0F2F79017800244D3E /* sunolessTests */,
 				D17BFE192F79017800244D3E /* sunolessUITests */,
 				D17BFE002F79017700244D3E /* Products */,
+				D17BFE372F790CB200244D3E /* build_dmg.sh */,
 			);
 			sourceTree = "<group>";
 		};
@@ -212,6 +218,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D17BFE382F790CB500244D3E /* build_dmg.sh in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -394,6 +401,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
@@ -426,6 +434,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
